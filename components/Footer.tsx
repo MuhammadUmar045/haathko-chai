@@ -19,7 +19,7 @@ export default function Footer() {
           <p>Retailers, tea boutiques and hotels</p>
           <p>
             <a href={`tel:${contact.phoneTel}`}>{contact.phoneDisplay}</a><br />
-            <a href={contact.website} target="_blank" rel="noopener">{contact.websiteLabel}</a>
+            <a href={`https://wa.me/${contact.phoneIntl}`} target="_blank" rel="noopener">WhatsApp us</a>
           </p>
         </div>
         <div>

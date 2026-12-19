@@ -27,18 +27,18 @@ const icons: Record<CraftStep['icon'], React.ReactNode> = {
 /** The five steps as a simple numbered row (it is a real sequence). */
 export default function Craft() {
   return (
-    <section className="craft section section--tint" id="craft">
+    <section className="craft section section--dark" id="craft">
       <div className="wrap">
         <div className="section-head" data-reveal>
-          <span className="kicker">By hand</span>
-          <h2>From bush to cup in five steps</h2>
+          <p className="eyebrow">How it is made</p>
+          <h2>From bush to box in five steps</h2>
           <p>Done the traditional orthodox way, a few kilos at a time.</p>
         </div>
         <ol className="steps-grid" data-reveal>
           {craft.map((s, i) => (
             <li key={s.title} className="step">
               <svg className="step__icon" viewBox="0 0 92 92" aria-hidden="true">{icons[s.icon]}</svg>
-              <span className="step__num">Step {i + 1}</span>
+              <span className="step__num">{String(i + 1).padStart(2, '0')}</span>
               <h3>{s.title}</h3>
               <p>{s.text}</p>
             </li>

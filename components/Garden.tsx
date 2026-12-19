@@ -29,6 +29,7 @@ function Film() {
             {/* eslint-disable-next-line @next/next/no-img-element */}
             <img
               src={POSTERS[poster]}
+              data-fallback={poster === POSTERS.length - 1 || undefined}
               alt=""
               loading="lazy"
               onError={next}
@@ -69,10 +70,10 @@ function Photo({ item }: { item: GalleryItem }) {
 
 export default function Garden() {
   return (
-    <section className="garden section" id="garden">
+    <section className="garden section section--sand" id="garden">
       <div className="wrap">
         <div className="section-head" data-reveal>
-          <span className="kicker">The garden</span>
+          <p className="eyebrow">Film</p>
           <h2>A morning at Farabari</h2>
           <p>Fresh leaf, the rolling table, and the first cup of the day.</p>
         </div>

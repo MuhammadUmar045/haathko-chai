@@ -71,12 +71,12 @@ export default function Teas() {
   };
 
   return (
-    <section className="teas section" id="teas">
+    <section className="teas section section--sand" id="teas">
       <div className="wrap">
         <div className="teas__head" data-reveal>
           <div className="section-head">
-            <span className="kicker">Our teas</span>
-            <h2>Two teas, one garden</h2>
+            <p className="eyebrow">Inside the box</p>
+            <h2>Get to know each tea</h2>
           </div>
           <div className="tabs" role="tablist" aria-label="Choose a tea">
             {teas.map((t, i) => (

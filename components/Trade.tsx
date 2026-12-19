@@ -85,10 +85,10 @@ export default function Trade() {
   const aria = (k: Field) => ({ 'aria-invalid': !!errors[k] || undefined, 'aria-describedby': errors[k] ? `err-${k}` : undefined });
 
   return (
-    <section className="trade section section--tint" id="trade">
+    <section className="trade section section--dark" id="trade">
       <div className="wrap trade__grid">
         <div className="trade__copy" data-reveal>
-          <span className="kicker">For retailers, tea boutiques and hotels</span>
+          <p className="eyebrow">For retailers, tea boutiques and hotels</p>
           <h2>Stock Haathko Chai</h2>
           <p className="lead">
             We supply retailers, tea boutiques and hotels directly from the estate.
@@ -106,9 +106,9 @@ export default function Trade() {
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6.6 10.8a15.1 15.1 0 0 0 6.6 6.6l2.2-2.2a1 1 0 0 1 1-.25 11.4 11.4 0 0 0 3.6.57 1 1 0 0 1 1 1V20a1 1 0 0 1-1 1A17 17 0 0 1 3 4a1 1 0 0 1 1-1h3.5a1 1 0 0 1 1 1c0 1.25.2 2.45.57 3.57a1 1 0 0 1-.25 1z" /></svg>
               <span><small>Call or WhatsApp</small>{contact.phoneDisplay}</span>
             </a>
-            <a className="contact-card__row" href={contact.website} target="_blank" rel="noopener">
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-3a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8 8 0 0 1 0-4h3.4a16.5 16.5 0 0 0 0 4zm.8 2h3a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zm3-8h-3a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8.1 8zM12 20a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h3a8 8 0 0 1-4.4 3.6zm1.7-5.6a16.5 16.5 0 0 0 0-4h3.4a8 8 0 0 1 0 4z" /></svg>
-              <span><small>Website</small>{contact.websiteLabel}</span>
+            <a className="contact-card__row" href={`https://wa.me/${contact.phoneIntl}`} target="_blank" rel="noopener">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm0 18a8 8 0 0 1-4.1-1.1l-.3-.2-3 .8.8-2.9-.2-.3A8 8 0 1 1 12 20z" /></svg>
+              <span><small>WhatsApp</small>Message us directly</span>
             </a>
           </div>
         </div>

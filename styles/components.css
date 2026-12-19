@@ -7,11 +7,14 @@
 }
 .btn:active { transform: translateY(1px); }
 .btn--primary { background: var(--yellow); color: var(--ink); }
-.btn--primary:hover { background: #E3B30B; }
+.btn--primary:hover { background: var(--yellow-2); }
 .btn--green { background: var(--green-2); color: #fff; }
 .btn--green:hover { background: var(--green); }
 .btn--outline { border-color: var(--green-2); color: var(--green-2); background: transparent; }
 .btn--outline:hover { background: var(--green-tint); }
+.btn--ghost { border-color: rgba(247, 243, 227, .55); color: var(--on-dark); background: transparent; }
+.btn--ghost:hover { background: rgba(247, 243, 227, .1); border-color: var(--on-dark); }
+.btn--lg { min-height: 54px; padding: .85rem 1.8rem; font-size: 1.03rem; }
 .btn--sm { min-height: 40px; padding: .45rem 1.05rem; font-size: .95rem; }
 .btn--block { width: 100%; }
 

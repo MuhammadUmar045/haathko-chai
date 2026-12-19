@@ -14,7 +14,7 @@ img, svg { display: block; max-width: 100%; }
 img { height: auto; }
 a { color: var(--green-2); }
 button, input, select, textarea { font: inherit; color: inherit; }
-h1, h2, h3 { margin: 0; font-family: var(--f-serif); font-weight: 500; line-height: 1.12; color: var(--green); letter-spacing: -.01em; }
+h1, h2, h3 { margin: 0; font-family: var(--f-serif); font-weight: 400; line-height: 1.1; color: var(--green); letter-spacing: -.015em; }
 p { margin: 0 0 1em; }
 p:last-child { margin-bottom: 0; }
 :focus-visible { outline: 3px solid var(--yellow); outline-offset: 3px; border-radius: 4px; }
@@ -23,11 +23,24 @@ p:last-child { margin-bottom: 0; }
 .section { padding-block: var(--section); }
 .section--tint { background: var(--green-tint); }
 .section--warm { background: var(--yellow-tint); }
+.section--sand { background: var(--sand); }
+.section--dark { background: var(--green-deep); color: var(--on-dark); }
+.section--dark h2, .section--dark h3 { color: var(--on-dark); }
+.section--dark .section-head p, .section--dark .lead { color: var(--on-dark-soft); }
+.section--dark .eyebrow, .section--dark .section-head .eyebrow { color: var(--yellow); }
+.section--dark .eyebrow::before { background: var(--yellow); }
 
 .section-head { max-width: 640px; margin-bottom: clamp(2rem, 4vw, 3rem); }
 .section-head h2 { font-size: var(--t-xl); margin-bottom: .6rem; }
 .section-head p { color: var(--ink-soft); font-size: var(--t-md); line-height: 1.55; }
 .section-head--center { margin-inline: auto; text-align: center; }
+.section-head--split { max-width: none; display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 1rem 3rem; }
+.section-head--split h2 { margin-bottom: 0; }
+.section-head--split > p { max-width: 30em; margin: 0; font-size: var(--t-base); }
+
+/* small label above a heading: a short rule plus sentence-case text */
+.eyebrow, .section-head .eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 1rem; color: var(--leaf); font-weight: 600; font-size: var(--t-sm); line-height: 1.4; }
+.eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
 
 .kicker { display: inline-block; margin-bottom: .9rem; color: var(--leaf); font-weight: 600; font-size: var(--t-sm); }
 .lead { font-size: var(--t-md); line-height: 1.6; color: var(--ink-soft); max-width: 36em; }

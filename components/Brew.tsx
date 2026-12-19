@@ -71,10 +71,10 @@ export default function Brew() {
   const label = { idle: 'Start steeping', brewing: 'Pause', paused: 'Resume', done: 'Brew again' }[phase];
 
   return (
-    <section className="brew section section--warm" id="brew">
+    <section className="brew section" id="brew">
       <div className="wrap brew__grid">
         <div className="brew__copy" data-reveal>
-          <span className="kicker">Brew</span>
+          <p className="eyebrow">Brewing</p>
           <h2>How to brew a perfect cup</h2>
           <ol className="brew__steps">{steps.map((s) => <li key={s}>{s}</li>)}</ol>
         </div>

@@ -2,14 +2,14 @@
 
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
-import { nav } from '@/lib/data';
+import { contact, nav } from '@/lib/data';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
 
   useEffect(() => {
-    const on = () => setScrolled(window.scrollY > 8);
+    const on = () => setScrolled(window.scrollY > 40);
     on();
     window.addEventListener('scroll', on, { passive: true });
     return () => window.removeEventListener('scroll', on);
@@ -23,25 +23,36 @@ export default function Header() {
   }, [open]);
 
   return (
-    <header className={`site-header${scrolled ? ' is-scrolled' : ''}`}>
-      <div className="site-header__inner wrap">
-        <a className="brand" href="#top" aria-label="Haathko Chai home">
-          <Image src="/images/seal-green.png" alt="" width={40} height={40} priority />
-          <span>Haathko Chai</span>
-        </a>
-        <nav className={`nav${open ? ' is-open' : ''}`} id="site-nav" aria-label="Main">
-          <ul>
-            {nav.map((n) => (
-              <li key={n.href}><a href={n.href} onClick={() => setOpen(false)}>{n.label}</a></li>
-            ))}
-            <li className="nav__cta"><a className="btn btn--primary btn--sm" href="#trade" onClick={() => setOpen(false)}>Trade enquiries</a></li>
-          </ul>
-        </nav>
-        <button className="nav-toggle" aria-controls="site-nav" aria-expanded={open} onClick={() => setOpen(!open)}>
-          <span /><span />
-          <span className="sr-only">Menu</span>
-        </button>
+    <>
+      <div className="announce">
+        <p className="wrap">
+          <span className="announce__lead">Now taking trade orders for the new season.{' '}</span>
+          <a href={`tel:${contact.phoneTel}`}>Call {contact.phoneDisplay}</a>
+        </p>
       </div>
-    </header>
+      <header className={`site-header${scrolled ? ' is-scrolled' : ''}${open ? ' is-open' : ''}`}>
+        <div className="site-header__inner wrap">
+          <a className="brand" href="#top" aria-label="Haathko Chai home">
+            <Image src="/images/seal-green.png" alt="" width={44} height={44} priority />
+            <span className="brand__text">
+              <span className="brand__name">Haathko Chai</span>
+              <span className="brand__sub">Farabari Tea Garden</span>
+            </span>
+          </a>
+          <nav className={`nav${open ? ' is-open' : ''}`} id="site-nav" aria-label="Main">
+            <ul>
+              {nav.map((n) => (
+                <li key={n.href}><a href={n.href} onClick={() => setOpen(false)}>{n.label}</a></li>
+              ))}
+            </ul>
+            <a className="btn btn--primary btn--sm nav__cta" href="#trade" onClick={() => setOpen(false)}>Trade enquiries</a>
+          </nav>
+          <button className="nav-toggle" aria-controls="site-nav" aria-expanded={open} onClick={() => setOpen(!open)}>
+            <span /><span />
+            <span className="sr-only">Menu</span>
+          </button>
+        </div>
+      </header>
+    </>
   );
 }

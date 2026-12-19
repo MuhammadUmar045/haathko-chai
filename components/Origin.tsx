@@ -36,7 +36,7 @@ export default function Origin() {
     <section className="origin section" id="origin">
       <div className="wrap origin__grid">
         <div className="origin__copy" data-reveal>
-          <span className="kicker">The estate</span>
+          <p className="eyebrow">The estate</p>
           <h2>Where the Teesta meets the forest</h2>
           <p className="lead">
             Farabari Tea Garden sits in the high foothills of the Himalayas, in the Dooars.

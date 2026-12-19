@@ -22,10 +22,9 @@ Vercel detects Next.js automatically; no settings or environment variables are n
 app/layout.tsx        fonts (self-hosted via next/font), metadata, global CSS
 app/page.tsx          the page: one component per section
 app/icon.png          favicon (Farabari seal)
-components/           Header, Hero, Ribbon, Origin (map), Craft, Teas, Brew, Garden, Trade, Footer
+components/           Brew, Collection, Craft, Footer, Garden, Header, Hero, Origin, Quote, RevealObserver, Teas, Trade
 components/TeaContext keeps "Our teas" and the brew timer on the same tea
 lib/data.ts           ALL content: teas, steps, nutrition, gallery, licences, phone, address
-lib/motion.ts         shared scroll loop, in-view and reduced-motion hooks
 styles/tokens.css     colours, type scale, spacing (change the brand here)
 styles/*.css          base, components, sections
 public/images/        images cut from the box artwork

@@ -16,6 +16,8 @@ export type Tea = {
   notes: string[];
   benefits: [string, string][];
   steep: number;
+  panel: string;
+  short: string;
 };
 
 export type CraftStep = {
@@ -36,8 +38,6 @@ export const contact = {
   phoneDisplay: '+91 94749 76987',
   phoneTel: '+919474976987',
   phoneIntl: '919474976987',
-  website: 'https://farabaritea.com',
-  websiteLabel: 'farabaritea.com',
   youtubeId: '3WjXWRvLaNw'
 };
 
@@ -57,18 +57,18 @@ export const licences: { label: string; value: string }[] = [
 ];
 
 export const nav = [
+  { href: '#collection', label: 'Our teas' },
   { href: '#origin', label: 'The estate' },
-  { href: '#craft', label: 'By hand' },
-  { href: '#teas', label: 'Our teas' },
-  { href: '#brew', label: 'Brew' },
-  { href: '#garden', label: 'The garden' }
+  { href: '#craft', label: 'How it is made' },
+  { href: '#brew', label: 'Brewing' },
+  { href: '#garden', label: 'Film' }
 ];
 
 export const highlights = [
   { title: 'Hand plucked', text: 'Two leaves and a bud, picked by hand' },
   { title: 'Single estate', text: 'Every leaf from Farabari Tea Garden' },
   { title: 'Small batches', text: 'Processed slowly, the traditional way' },
-  { title: '100% vegetarian', text: 'Best within 24 months of packing' }
+  { title: 'Orthodox method', text: 'Whole leaf, never cut, torn or curled' }
 ];
 
 // The five-step process (a real sequence, so it is numbered).
@@ -96,6 +96,8 @@ export const teas: Tea[] = [
       'theaflavins, thearubigins and the amino acid L-theanine. A full, strong cup with the ' +
       'muscatel note our garden is known for.',
     notes: ['Muscatel', 'Malty', 'Strong aroma'],
+    panel: '#F5E4D2',
+    short: 'A full, bright copper cup with the muscatel note our garden is known for.',
     benefits: [
       ['Theaflavins', 'unique antioxidants that support heart health'],
       ['Polyphenols', 'help reduce inflammation and support gut health'],
@@ -119,6 +121,8 @@ export const teas: Tea[] = [
       'its vibrant colour and delicate, earthy flavour. High in antioxidants and low in ' +
       'caffeine, it focuses the mind and soothes the soul.',
     notes: ['Fresh', 'Earthy', 'Delicate'],
+    panel: '#E9EFD3',
+    short: 'Light, fresh and gently earthy, with a pale gold-green liquor and low caffeine.',
     benefits: [
       ['Antioxidants', 'protect cells from damage'],
       ['Catechins', 'support metabolism and immunity'],
