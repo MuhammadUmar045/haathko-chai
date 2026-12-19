@@ -1,7 +1,0 @@
-/* Self-hosted fonts (from Fontsource, SIL Open Font License) — work offline */
-@font-face { font-family: 'Ultra'; src: url('../assets/fonts/ultra-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Yellowtail'; src: url('../assets/fonts/yellowtail-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: 'Spectral'; src: url('../assets/fonts/spectral-latin-400-normal.woff2') format('woff2'); font-weight: 400; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Spectral'; src: url('../assets/fonts/spectral-latin-400-italic.woff2') format('woff2'); font-weight: 400; font-style: italic; font-display: swap; }
-@font-face { font-family: 'Spectral'; src: url('../assets/fonts/spectral-latin-500-normal.woff2') format('woff2'); font-weight: 500; font-style: normal; font-display: swap; }
-@font-face { font-family: 'Spectral'; src: url('../assets/fonts/spectral-latin-700-normal.woff2') format('woff2'); font-weight: 700; font-style: normal; font-display: swap; }

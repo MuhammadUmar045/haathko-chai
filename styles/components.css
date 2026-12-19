@@ -1,0 +1,68 @@
+/* ---------- Buttons ---------- */
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  min-height: 48px; padding: .7rem 1.4rem; border-radius: var(--r-pill);
+  border: 1.5px solid transparent; font-weight: 600; font-size: 1rem; line-height: 1.2;
+  text-decoration: none; cursor: pointer; transition: background .2s, color .2s, border-color .2s, transform .15s;
+}
+.btn:active { transform: translateY(1px); }
+.btn--primary { background: var(--yellow); color: var(--ink); }
+.btn--primary:hover { background: #E3B30B; }
+.btn--green { background: var(--green-2); color: #fff; }
+.btn--green:hover { background: var(--green); }
+.btn--outline { border-color: var(--green-2); color: var(--green-2); background: transparent; }
+.btn--outline:hover { background: var(--green-tint); }
+.btn--sm { min-height: 40px; padding: .45rem 1.05rem; font-size: .95rem; }
+.btn--block { width: 100%; }
+
+/* ---------- Tabs ---------- */
+.tabs { display: inline-flex; gap: 4px; padding: 4px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--r-pill); }
+.tab {
+  border: 0; background: none; cursor: pointer; padding: .55rem 1.2rem; border-radius: var(--r-pill);
+  font-weight: 600; color: var(--ink-soft); transition: background .2s, color .2s;
+}
+.tab:hover { color: var(--green); }
+.tab[aria-selected="true"] { background: var(--green-2); color: #fff; }
+
+/* ---------- Chips (radio / checkbox) ---------- */
+.chip { cursor: pointer; position: relative; }
+.chip input { position: absolute; opacity: 0; pointer-events: none; }
+.chip span {
+  display: inline-flex; align-items: center; padding: .45rem 1rem; border-radius: var(--r-pill);
+  border: 1.5px solid var(--line); background: var(--paper); font-weight: 500; font-size: .95rem; transition: all .2s;
+}
+.chip input:checked + span { border-color: var(--green-2); background: var(--green-tint); color: var(--green); }
+.chip input:focus-visible + span { outline: 3px solid var(--yellow); outline-offset: 2px; }
+
+/* ---------- Form fields ---------- */
+.field { display: grid; gap: .35rem; margin: 0 0 1rem; border: 0; padding: 0; min-width: 0; }
+.field label, .field legend { font-weight: 500; font-size: .95rem; }
+.field .optional { color: var(--ink-soft); font-weight: 400; }
+.field input, .field select, .field textarea {
+  width: 100%; min-height: 48px; padding: .7rem .9rem; font-size: 1rem;
+  background: var(--paper); border: 1.5px solid var(--line); border-radius: var(--r-sm); transition: border-color .2s, box-shadow .2s;
+}
+.field textarea { resize: vertical; min-height: 96px; }
+.field input:focus, .field select:focus, .field textarea:focus { outline: none; border-color: var(--green-2); box-shadow: 0 0 0 3px rgba(47, 107, 63, .15); }
+.field.has-error input, .field.has-error select { border-color: #B3381C; }
+.field__error { margin: 0; font-size: .875rem; color: #B3381C; }
+.field__error:empty { display: none; }
+.field-row { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: 0 1rem; }
+.field--choices { display: flex; flex-wrap: wrap; gap: .5rem; }
+.field--choices legend { width: 100%; margin-bottom: .4rem; }
+@media (max-width: 560px) { .field-row { grid-template-columns: minmax(0, 1fr); } }
+
+/* ---------- Accordion ---------- */
+.accordion { border-top: 1px solid var(--line); }
+.accordion__btn {
+  width: 100%; display: flex; justify-content: space-between; align-items: center; gap: 1rem;
+  padding: 1rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; cursor: pointer; text-align: left;
+  font-weight: 600; color: var(--green);
+}
+.accordion__icon { width: 12px; height: 12px; flex: none; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .25s var(--ease); }
+.accordion__btn[aria-expanded="true"] .accordion__icon { transform: rotate(225deg) translateY(-3px); }
+.accordion__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s var(--ease); }
+.accordion__panel > div { overflow: hidden; }
+.accordion__btn[aria-expanded="true"] + .accordion__panel { grid-template-rows: 1fr; }
+.accordion__panel > div > :first-child { margin-top: 1rem; }
+.accordion__panel > div > :last-child { margin-bottom: 1.2rem; }
