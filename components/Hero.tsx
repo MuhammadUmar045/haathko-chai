@@ -10,11 +10,11 @@ export default function Hero() {
           <p className="hero__eyebrow">Single estate tea from the Dooars</p>
           <h1>
             <span>Haathko chai.</span>
-            <em>Tea made by hand.</em>
+            <em>Tea processed by hand.</em>
           </h1>
           <p className="hero__lede">
-            Orthodox black and green tea, hand plucked and made in small batches at
-            Farabari Tea Garden, on the virgin banks of the Teesta.
+            Our tea grows in the virgin soil on the banks of the Teesta River. At
+            Farabari Tea Garden, our orthodox black and green teas are hand-plucked and processed in small batches.
           </p>
           <div className="hero__actions">
             <a className="btn btn--primary btn--lg" href="#collection">Explore the teas</a>
@@ -36,7 +36,7 @@ export default function Hero() {
             alt="Haathko Chai Black Tea, 100 g box"
             width={1126} height={1010} priority sizes="(max-width: 900px) 60vw, 400px"
           />
-          <p className="hero__badge" aria-hidden="true"><b>100 g</b>whole leaf</p>
+          <p className="hero__badge" aria-hidden="true"><b>100 g</b><b>250 g</b>whole leaf</p>
         </div>
       </div>
 

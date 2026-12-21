@@ -6,7 +6,7 @@ const notes = {
   garden: ['Farabari Tea Garden', 'Our single estate. Every leaf in a Haathko Chai box is grown, plucked and made here.'],
   forest: ['Baikunthapur Forest', 'Old sal forest next to the garden keeps the air clean and the soil rich.'],
   siliguri: ['Siliguri', 'Our processing unit and office, where each batch is packed and sent out.'],
-  river: ['Teesta river', 'Snow-fed water from the Himalayas. The bushes grow on its fertile, virgin banks.']
+  river: ['Teesta River', 'Snow-fed water from the Himalayas. The bushes grow in fertile virgin soil along its banks.']
 } as const;
 type Spot = keyof typeof notes;
 
@@ -39,12 +39,12 @@ export default function Origin() {
           <p className="eyebrow">The estate</p>
           <h2>Where the Teesta meets the forest</h2>
           <p className="lead">
-            Farabari Tea Garden sits in the high foothills of the Himalayas, in the Dooars.
-            The bushes grow on fertile virgin soil along the banks of the Teesta river,
+            Farabari Tea Garden sits on the high foothills of the Himalayas, in the Dooars.
+            The bushes grow on fertile virgin soil along the banks of the Teesta River,
             beside the old sal woods of Baikunthapur Forest.
           </p>
           <p>
-            Snow-fed water, forest air and soil that had never been farmed before give the leaf
+            Snow-fed water, forest air and soil that had never been tilled before give the leaf
             its strength. We keep that character intact by doing everything slowly and by hand.
           </p>
           <dl className="facts">
@@ -57,7 +57,7 @@ export default function Origin() {
         <div className="map" data-reveal>
           <svg className="map__svg" viewBox="0 0 600 560" role="img" aria-labelledby="map-title map-desc">
             <title id="map-title">Map of Farabari Tea Garden</title>
-            <desc id="map-desc">Farabari sits on the Teesta river between the Himalayan foothills to the north, Baikunthapur Forest to the west and Siliguri to the south-west.</desc>
+            <desc id="map-desc">Farabari sits on the Teesta River between the Himalayan foothills to the north, Baikunthapur Forest to the west and Siliguri to the south-west.</desc>
             <defs>
               <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
                 <line x1="0" y1="0" x2="0" y2="7" stroke="currentColor" strokeWidth="1.4" />
@@ -80,7 +80,7 @@ export default function Origin() {
             </g>
 
             <path className="map__river map__river--bank" d={RIVER} />
-            <path className={`map__river${spot === 'river' ? ' is-active' : ''}`} d={RIVER} {...spotProps('river', 'Teesta river')} style={{ cursor: 'pointer' }} />
+            <path className={`map__river${spot === 'river' ? ' is-active' : ''}`} d={RIVER} {...spotProps('river', 'Teesta River')} style={{ cursor: 'pointer' }} />
             <text className="map__label map__label--river" x="410" y="520">Teesta</text>
 
             <g className={`map__rows${spot === 'garden' ? ' is-active' : ''}`} {...spotProps('garden', 'Farabari Tea Garden')}>

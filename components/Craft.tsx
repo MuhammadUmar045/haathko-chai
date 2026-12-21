@@ -40,7 +40,7 @@ export default function Craft() {
               <svg className="step__icon" viewBox="0 0 92 92" aria-hidden="true">{icons[s.icon]}</svg>
               <span className="step__num">{String(i + 1).padStart(2, '0')}</span>
               <h3>{s.title}</h3>
-              <p>{s.text}</p>
+              {s.text.split('\n').map(line => <p key={line}>{line}</p>)}
             </li>
           ))}
         </ol>

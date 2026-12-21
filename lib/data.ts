@@ -48,12 +48,11 @@ export const address = [
   'Dist. Darjeeling, West Bengal'
 ];
 
-// Fill these in when ready. Empty values show as "To be added".
-export const licences: { label: string; value: string }[] = [
-  { label: 'Tea Board Licence No.', value: '' },
-  { label: 'FSSAI Licence No.', value: '' },
-  { label: 'Trade Licence No.', value: '' },
-  { label: 'GSTN', value: '' }
+export const certificates = [
+  { id: 'tea-board', title: 'Tea Board licence', detail: 'Issued 29 September 2026' },
+  { id: 'fssai', title: 'FSSAI state licence', detail: 'Valid until 23 January 2027' },
+  { id: 'trade', title: 'Trade licence', detail: 'Shown copy expired 14 September 2026' },
+  { id: 'gst', title: 'GST registration', detail: 'Effective from 27 February 2026' }
 ];
 
 export const nav = [
@@ -76,7 +75,7 @@ export const craft: CraftStep[] = [
   { title: 'Hand plucked', text: 'Only two leaves and a bud, picked by hand from our single estate at the peak of freshness.', icon: 'pluck' },
   { title: 'Withered', text: 'The fresh leaf rests and softens slowly, losing moisture so it can be rolled without breaking.', icon: 'wither' },
   { title: 'Rolled by hand', text: 'Small batches are rolled by hand to twist the leaf and release its juices and aroma.', icon: 'roll' },
-  { title: 'Oxidised or fixed', text: 'Black tea is left to oxidise to a deep copper. Green tea is fixed straight away to keep its colour.', icon: 'oxidise' },
+  { title: 'Oxidised or fixed', text: 'For black tea, the hand-rolled leaves are left to oxidise until they turn a deep copper colour.\nFor green tea, we fix the leaves by pan-frying them before hand-rolling to preserve their green colour and texture.', icon: 'oxidise' },
   { title: 'Dried and sorted', text: 'The leaf is dried, then sorted by hand so every box holds whole, even leaf.', icon: 'dry' }
 ];
 

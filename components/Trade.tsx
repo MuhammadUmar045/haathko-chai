@@ -91,7 +91,7 @@ export default function Trade() {
           <p className="eyebrow">For retailers, tea boutiques and hotels</p>
           <h2>Stock Haathko Chai</h2>
           <p className="lead">
-            We supply retailers, tea boutiques and hotels directly from the estate.
+            We supply tea to retailers, tea boutiques and hotels directly from the factory.
             Tell us what you need and we&apos;ll reply with samples, pricing and lead times.
           </p>
           <ul className="audience">

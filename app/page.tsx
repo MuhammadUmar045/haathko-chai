@@ -7,6 +7,7 @@ import Quote from '@/components/Quote';
 import Teas from '@/components/Teas';
 import Brew from '@/components/Brew';
 import Garden from '@/components/Garden';
+import Certificates from '@/components/Certificates';
 import Trade from '@/components/Trade';
 import Footer from '@/components/Footer';
 import RevealObserver from '@/components/RevealObserver';
@@ -27,6 +28,7 @@ export default function Home() {
           <Brew />
         </TeaProvider>
         <Garden />
+        <Certificates />
         <Trade />
       </main>
       <Footer />

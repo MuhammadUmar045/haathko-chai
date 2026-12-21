@@ -24,7 +24,7 @@ function TeaInfo({ tea }: { tea: Tea }) {
   return (
     <div className="tea-info">
       <h3>{tea.name}</h3>
-      <p className="tea-info__style">{tea.style}, 100 g</p>
+      <p className="tea-info__style">{tea.style}, 100 g and 250 g</p>
       <p className="tea-info__tag">{tea.tagline}</p>
       <p>{tea.description}</p>
       <dl className="tea-info__meta">
@@ -50,7 +50,7 @@ function TeaInfo({ tea }: { tea: Tea }) {
           <p className="small">Almost zero calories when brewed without sugar or milk. Not recommended for infants below 1 year of age.</p>
         </Accordion>
         <Accordion id={`store-${tea.id}`} title="Storage and shelf life">
-          <p>Store in a cool, dry place. Best before 24 months from the date of packaging. Natural colour variations may occur.</p>
+          <p>Store in a cool, dry place in an airtight container. Best before 24 months from the date of packaging. Natural colour variations may occur.</p>
         </Accordion>
       </div>
     </div>
