@@ -24,7 +24,7 @@ function TeaInfo({ tea }: { tea: Tea }) {
   return (
     <div className="tea-info">
       <h3>{tea.name}</h3>
-      <p className="tea-info__style">{tea.style}, 100 g and 250 g</p>
+      <p className="tea-info__style">{tea.style}, 100 g &amp; 200 g</p>
       <p className="tea-info__tag">{tea.tagline}</p>
       <p>{tea.description}</p>
       <dl className="tea-info__meta">

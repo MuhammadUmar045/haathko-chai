@@ -36,7 +36,7 @@ export default function Hero() {
             alt="Haathko Chai Black Tea, 100 g box"
             width={1126} height={1010} priority sizes="(max-width: 900px) 60vw, 400px"
           />
-          <p className="hero__badge" aria-hidden="true"><b>100 g</b><b>250 g</b>whole leaf</p>
+          <p className="hero__badge" aria-hidden="true"><b>100 g &amp; 200 g</b>whole leaf</p>
         </div>
       </div>
 

@@ -1,5 +1,5 @@
 import Image from 'next/image';
-import { address, contact, certificates } from '@/lib/data';
+import { address, contact } from '@/lib/data';
 
 export default function Footer() {
   return (
@@ -23,10 +23,8 @@ export default function Footer() {
           </p>
         </div>
         <div>
-          <h3 className="site-footer__h"><a href="#certificates">Certificates</a></h3>
-          {certificates.map(({ id, title }) => (
-            <div key={id}><a href={`/images/certificates/${id}.png`}>{title}</a></div>
-          ))}
+          <h3 className="site-footer__h"><a href="#certificates">Licence numbers</a></h3>
+          <p>Tea Board, FSSAI, trade licence and GSTIN</p>
         </div>
       </div>
       <div className="wrap site-footer__base">

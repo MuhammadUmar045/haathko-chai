@@ -62,7 +62,7 @@
   padding: 1rem 0; border: 0; border-bottom: 1px solid var(--line); background: none; cursor: pointer; text-align: left;
   font-weight: 600; color: var(--green);
 }
-.accordion__icon { width: 12px; height: 12px; flex: none; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .25s var(--ease); }
+.accordion__icon { margin-right: 6px; width: 12px; height: 12px; flex: none; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg) translateY(-3px); transition: transform .25s var(--ease); }
 .accordion__btn[aria-expanded="true"] .accordion__icon { transform: rotate(225deg) translateY(-3px); }
 .accordion__panel { display: grid; grid-template-rows: 0fr; transition: grid-template-rows .3s var(--ease); }
 .accordion__panel > div { overflow: hidden; }

@@ -49,10 +49,10 @@ export const address = [
 ];
 
 export const certificates = [
-  { id: 'tea-board', title: 'Tea Board licence', detail: 'Issued 29 September 2026' },
-  { id: 'fssai', title: 'FSSAI state licence', detail: 'Valid until 23 January 2027' },
-  { id: 'trade', title: 'Trade licence', detail: 'Shown copy expired 14 September 2026' },
-  { id: 'gst', title: 'GST registration', detail: 'Effective from 27 February 2026' }
+  { title: 'Tea Board licence', number: 'TB|LC|C-10133' },
+  { title: 'FSSAI licence', number: '12826009000015' },
+  { title: 'Trade licence', number: '0917P934525366751' },
+  { title: 'GSTIN', number: '19AIIPS0857K1ZN' }
 ];
 
 export const nav = [

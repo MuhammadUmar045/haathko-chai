@@ -4,17 +4,18 @@ import Image from 'next/image';
 import { useRef, useState } from 'react';
 import { contact } from '@/lib/data';
 
-type Field = 'name' | 'business' | 'type' | 'city' | 'phone';
+type Field = 'name' | 'business' | 'type' | 'city' | 'phone' | 'email';
 type Values = Record<Field, string> & { message: string; teas: string[] };
 
-const empty: Values = { name: '', business: '', type: '', city: '', phone: '', message: '', teas: ['Black Tea'] };
+const empty: Values = { name: '', business: '', type: '', city: '', phone: '', email: '', message: '', teas: ['Black Tea'] };
 
 const rules: Record<Field, (v: string) => true | string> = {
   name: (v) => v.trim().length >= 2 || 'Enter your name.',
   business: (v) => v.trim().length >= 2 || 'Enter your business name.',
   type: (v) => !!v || 'Choose your business type.',
   city: (v) => v.trim().length >= 2 || 'Enter your city.',
-  phone: (v) => /^[+\d][\d\s-]{8,15}$/.test(v.trim()) || 'Enter a mobile number with at least 10 digits.'
+  email: (v) => !v.trim() || /^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(v.trim()) || 'Enter a valid email address.',
+  phone: (v) => /^\+?[\d -]+$/.test(v.trim()) && /^[0-9]{10,15}$/.test(v.replace(/\D/g, '')) || 'Enter a mobile number with 10 to 15 digits.'
 };
 
 const audiences = [
@@ -67,6 +68,7 @@ export default function Trade() {
       `Business: ${v.business.trim()} (${v.type})`,
       `City: ${v.city.trim()}`,
       `Mobile: ${v.phone.trim()}`,
+      v.email.trim() ? `Email: ${v.email.trim()}` : '',
       `Teas: ${v.teas.join(', ') || 'Not sure yet'}`,
       v.message.trim() ? `Details: ${v.message.trim()}` : ''
     ].filter(Boolean).join('\n');
@@ -126,6 +128,7 @@ export default function Trade() {
             {field('city', 'City', <input id="tf-city" name="city" autoComplete="address-level2" value={v.city} onChange={(e) => set('city', e.target.value)} {...aria('city')} />)}
           </div>
           {field('phone', 'Mobile number', <input id="tf-phone" name="phone" type="tel" inputMode="tel" autoComplete="tel" value={v.phone} onChange={(e) => set('phone', e.target.value)} {...aria('phone')} />)}
+          {field('email', 'Your email (optional)', <input id="tf-email" name="email" type="email" autoComplete="email" value={v.email} onChange={(e) => set('email', e.target.value)} {...aria('email')} />)}
           <fieldset className="field field--choices">
             <legend>Teas you&apos;re interested in</legend>
             {['Black Tea', 'Green Tea'].map((t) => (
