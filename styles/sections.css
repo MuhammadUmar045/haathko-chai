@@ -288,3 +288,20 @@
   .field-row { grid-template-columns: minmax(0, 1fr); }
   .nav, .nav ul { gap: 1rem; }
 }
+
+/* The mask follows the packet's horizontal and vertical type scales. */
+.brand-seal { display: inline-block; position: relative; flex: none; }
+.brand-seal sup { position: absolute; top: 0; right: -.6em; font: bold .8rem Arial, sans-serif; color: white; }
+.brand__text { gap: .25rem; }
+.wordmark, .hero h1 .wordmark {
+  display: inline-flex; align-items: flex-start; vertical-align: baseline;
+  width: 6.6em; max-width: 100%; line-height: 1; color: inherit;
+}
+.wordmark::before {
+  content: ""; flex: 1; aspect-ratio: 7.895; background: currentColor;
+  mask: url('/images/haathko-wordmark.svg') center / 100% 100% no-repeat;
+}
+.wordmark sup { position: static; font: bold .45em/1 Arial, sans-serif; margin-left: .12em; }
+.hero h1 .wordmark { display: flex; margin-bottom: .24em; }
+.site-footer__word .wordmark { display: flex; }
+@media (forced-colors: active) { .wordmark::before { background: CanvasText; } }

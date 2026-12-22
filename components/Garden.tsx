@@ -20,7 +20,7 @@ function Film() {
         {playing ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${contact.youtubeId}?autoplay=1&rel=0&playsinline=1`}
-            title="Haathko Chai at Farabari Tea Garden"
+            title="Haathko Chai™ at Farabari Tea™ Garden"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
           />

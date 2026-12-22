@@ -6,7 +6,7 @@ export default function Quote() {
         <blockquote>
           <p>&ldquo;Haathko&rdquo; means <em>by hand</em>. Every leaf in the box was plucked, rolled and sorted with care by the people of Farabari.</p>
         </blockquote>
-        <figcaption>Farabari Tea Co., Siliguri</figcaption>
+        <figcaption>Farabari Tea™ Co., Siliguri</figcaption>
       </figure>
     </section>
   );

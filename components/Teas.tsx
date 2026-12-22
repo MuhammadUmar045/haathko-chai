@@ -105,7 +105,7 @@ export default function Teas() {
                 key={`${tea.id}-${view}`}
                 className="teas__img"
                 src={view === 'box' ? tea.boxImg : tea.cupImg}
-                alt={view === 'box' ? `Haathko Chai ${tea.name} box` : `A glass cup of brewed ${tea.name}`}
+                alt={view === 'box' ? `Haathko Chai™ ${tea.name} box` : `A glass cup of brewed ${tea.name}`}
                 width={1126} height={1010} sizes="(max-width: 900px) 90vw, 520px"
               />
             </div>

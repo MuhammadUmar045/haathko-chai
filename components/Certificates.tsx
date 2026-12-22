@@ -5,7 +5,7 @@ export default function Certificates() {
     <section className="section" id="certificates" aria-labelledby="certificates-title">
       <div className="wrap">
         <div className="section-head">
-          <p className="eyebrow">Farabari Tea Co.</p>
+          <p className="eyebrow">Farabari Tea™ Co.</p>
           <h2 id="certificates-title">Licence and registration numbers</h2>
         </div>
         <dl className="certificate-grid">

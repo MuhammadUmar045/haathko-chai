@@ -42,7 +42,7 @@ export const contact = {
 };
 
 export const address = [
-  'Farabari Tea Co',
+  'Farabari Tea™ Co',
   '147, Suryashikha Sarani',
   'PO Rabindra Sarani, Siliguri 734006',
   'Dist. Darjeeling, West Bengal'
@@ -65,7 +65,7 @@ export const nav = [
 
 export const highlights = [
   { title: 'Hand plucked', text: 'Two leaves and a bud, picked by hand' },
-  { title: 'Single estate', text: 'Every leaf from Farabari Tea Garden' },
+  { title: 'Single estate', text: 'Every leaf from Farabari Tea™ Garden' },
   { title: 'Small batches', text: 'Processed slowly, the traditional way' },
   { title: 'Orthodox method', text: 'Whole leaf, never cut, torn or curled' }
 ];

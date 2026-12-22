@@ -1,5 +1,7 @@
 'use client';
 
+import Wordmark from './Wordmark';
+
 import Image from 'next/image';
 import { useRef, useState } from 'react';
 import { contact } from '@/lib/data';
@@ -63,7 +65,7 @@ export default function Trade() {
     if (first) { form.current?.querySelector<HTMLElement>(`#tf-${first}`)?.focus(); return; }
 
     const msg = [
-      'Trade enquiry for Haathko Chai',
+      'Trade enquiry for Haathko Chai™',
       `Name: ${v.name.trim()}`,
       `Business: ${v.business.trim()} (${v.type})`,
       `City: ${v.city.trim()}`,
@@ -91,7 +93,7 @@ export default function Trade() {
       <div className="wrap trade__grid">
         <div className="trade__copy" data-reveal>
           <p className="eyebrow">For retailers, tea boutiques and hotels</p>
-          <h2>Stock Haathko Chai</h2>
+          <h2>Stock <Wordmark /></h2>
           <p className="lead">
             We supply tea to retailers, tea boutiques and hotels directly from the factory.
             Tell us what you need and we&apos;ll reply with samples, pricing and lead times.
@@ -147,7 +149,7 @@ export default function Trade() {
 
           {done && (
             <div className="trade-form__done">
-              <Image src="/images/seal-green.png" alt="" width={80} height={80} />
+              <span className="brand-seal"><Image src="/images/seal-green.png" alt="" width={80} height={80} /><sup aria-hidden="true">™</sup></span>
               <h3>Enquiry ready to send</h3>
               <p>WhatsApp has opened in a new tab. If it didn&apos;t, call us on <a href={`tel:${contact.phoneTel}`}>{contact.phoneDisplay}</a>.</p>
               <button className="btn btn--outline" type="button" autoFocus onClick={() => { setV(empty); setErrors({}); setDone(false); }}>
