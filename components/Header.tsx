@@ -38,7 +38,7 @@ export default function Header() {
             <span className="brand-seal"><Image src="/images/seal-green.png" alt="" width={44} height={44} priority /><sup aria-hidden="true">™</sup></span>
             <span className="brand__text">
               <span className="brand__name"><Wordmark /></span>
-              <span className="brand__sub">Farabari Tea™ Garden</span>
+              <span className="brand__sub">Farabari Tea Garden</span>
             </span>
           </a>
           <nav className={`nav${open ? ' is-open' : ''}`} id="site-nav" aria-label="Main">

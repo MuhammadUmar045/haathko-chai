@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { certificates } from '@/lib/data';
 
 export default function Certificates() {
@@ -12,7 +13,12 @@ export default function Certificates() {
           {certificates.map(({ title, number }) => (
             <div key={title}>
               <dt>{title}</dt>
-              <dd>{number}</dd>
+              <dd>
+                {number}
+                {title === 'FSSAI licence' && (
+                  <Image src="/images/fssai.jpg" width={64} height={54} alt="" />
+                )}
+              </dd>
             </div>
           ))}
         </dl>

@@ -17,10 +17,11 @@ export default function Footer() {
         </div>
         <div>
           <h3 className="site-footer__h">Trade enquiries</h3>
-          <p>Retailers, tea boutiques and hotels</p>
+          <p>Retailers, Tea Boutiques and Hotels</p>
           <p>
             <a href={`tel:${contact.phoneTel}`}>{contact.phoneDisplay}</a><br />
-            <a href={`https://wa.me/${contact.phoneIntl}`} target="_blank" rel="noopener">WhatsApp us</a>
+            <a href={`https://wa.me/${contact.phoneIntl}`} target="_blank" rel="noopener">WhatsApp us</a><br />
+            <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
         </div>
         <div>

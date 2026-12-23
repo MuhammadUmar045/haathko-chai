@@ -32,7 +32,7 @@ export default function Craft() {
         <div className="section-head" data-reveal>
           <p className="eyebrow">How it is made</p>
           <h2>From bush to box in five steps</h2>
-          <p>Done the traditional orthodox way, a few kilos at a time.</p>
+          <p>The traditional orthodox way, a few kilos at a time.</p>
         </div>
         <ol className="steps-grid" data-reveal>
           {craft.map((s, i) => (

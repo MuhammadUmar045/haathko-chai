@@ -28,13 +28,13 @@ export type CraftStep = {
 
 export type GalleryItem = {
   src: string;
-  fallback: string;
   caption: string;
   wide?: boolean;
   steam?: boolean;
 };
 
 export const contact = {
+  email: 'mail@farabaritea.com',
   phoneDisplay: '+91 94749 76987',
   phoneTel: '+919474976987',
   phoneIntl: '919474976987',
@@ -64,18 +64,18 @@ export const nav = [
 ];
 
 export const highlights = [
-  { title: 'Hand plucked', text: 'Two leaves and a bud, picked by hand' },
-  { title: 'Single estate', text: 'Every leaf from Farabari Tea™ Garden' },
-  { title: 'Small batches', text: 'Processed slowly, the traditional way' },
+  { title: 'Hand plucked', text: 'Two leaves and a bud picked by hand' },
+  { title: 'Single estate', text: 'Every leaf from Farabari Tea Garden' },
+  { title: 'Small batches', text: 'Processed slowly in the traditional way' },
   { title: 'Orthodox method', text: 'Whole leaf, never cut, torn or curled' }
 ];
 
 // The five-step process (a real sequence, so it is numbered).
 export const craft: CraftStep[] = [
-  { title: 'Hand plucked', text: 'Only two leaves and a bud, picked by hand from our single estate at the peak of freshness.', icon: 'pluck' },
+  { title: 'Hand plucked', text: 'Only two leaves and a bud picked by hand from our single estate at the peak of freshness.', icon: 'pluck' },
   { title: 'Withered', text: 'The fresh leaf rests and softens slowly, losing moisture so it can be rolled without breaking.', icon: 'wither' },
   { title: 'Rolled by hand', text: 'Small batches are rolled by hand to twist the leaf and release its juices and aroma.', icon: 'roll' },
-  { title: 'Oxidised or fixed', text: 'For black tea, the hand-rolled leaves are left to oxidise until they turn a deep copper colour.\nFor green tea, we fix the leaves by pan-frying them before hand-rolling to preserve their green colour and texture.', icon: 'oxidise' },
+  { title: 'Oxidised or fixed', text: 'For black tea, the hand-rolled leaves are left to oxidise until they turn deep copper colour.\nFor green tea, we fix the leaves by pan-frying them before hand-rolling to preserve their green colour and texture.', icon: 'oxidise' },
   { title: 'Dried and sorted', text: 'The leaf is dried, then sorted by hand so every box holds whole, even leaf.', icon: 'dry' }
 ];
 
@@ -145,11 +145,8 @@ export const nutrition: [string, string][] = [
   ['Sodium (Na)', '50.17 mg']
 ];
 
-// Drop real photos into public/images/gallery/ with these file names.
-// Until a photo exists, the fallback image is shown.
 export const gallery: GalleryItem[] = [
-  { src: '/images/gallery/garden.jpg', fallback: '/images/sketch-green.jpg', caption: 'Rows of bushes above the Teesta', wide: true },
-  { src: '/images/gallery/fresh-leaves.jpg', fallback: '/images/spoon-green.jpg', caption: 'Two leaves and a bud' },
-  { src: '/images/gallery/processed-tea.jpg', fallback: '/images/spoon-black.jpg', caption: 'Hand-rolled black leaf' },
-  { src: '/images/gallery/brewed-cup.jpg', fallback: '/images/cup-black.jpg', caption: 'Just brewed, still steaming', steam: true }
+  { src: '/images/spoon-green.jpg', caption: 'Two leaves and a bud' },
+  { src: '/images/spoon-black.jpg', caption: 'Hand-rolled black leaf' },
+  { src: '/images/cup-black.jpg', caption: 'Just brewed, still steaming', wide: true, steam: true }
 ];

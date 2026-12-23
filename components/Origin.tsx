@@ -5,7 +5,7 @@ import Wordmark from './Wordmark';
 import { useState } from 'react';
 
 const notes = {
-  garden: ['Farabari Tea™ Garden', <>Our single estate. Every leaf in a <Wordmark /> box is grown, plucked and made here.</>],
+  garden: ['Farabari Tea Garden', <>Our single estate. Every leaf in a <Wordmark /> box is grown, plucked and made here.</>],
   forest: ['Baikunthapur Forest', 'Old sal forest next to the garden keeps the air clean and the soil rich.'],
   siliguri: ['Siliguri', 'Our processing unit and office, where each batch is packed and sent out.'],
   river: ['Teesta River', 'Snow-fed water from the Himalayas. The bushes grow in fertile virgin soil along its banks.']
@@ -41,7 +41,7 @@ export default function Origin() {
           <p className="eyebrow">The estate</p>
           <h2>Where the Teesta meets the forest</h2>
           <p className="lead">
-            Farabari Tea™ Garden sits on the high foothills of the Himalayas, in the Dooars.
+            Farabari Tea Garden sits on the high foothills of the Himalayas, in the Dooars.
             The bushes grow on fertile virgin soil along the banks of the Teesta River,
             beside the old sal woods of Baikunthapur Forest.
           </p>
@@ -58,7 +58,7 @@ export default function Origin() {
 
         <div className="map" data-reveal>
           <svg className="map__svg" viewBox="0 0 600 560" role="img" aria-labelledby="map-title map-desc">
-            <title id="map-title">Map of Farabari Tea™ Garden</title>
+            <title id="map-title">Map of Farabari Tea Garden</title>
             <desc id="map-desc">Farabari sits on the Teesta River between the Himalayan foothills to the north, Baikunthapur Forest to the west and Siliguri to the south-west.</desc>
             <defs>
               <pattern id="hatch" width="7" height="7" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
@@ -85,7 +85,7 @@ export default function Origin() {
             <path className={`map__river${spot === 'river' ? ' is-active' : ''}`} d={RIVER} {...spotProps('river', 'Teesta River')} style={{ cursor: 'pointer' }} />
             <text className="map__label map__label--river" x="410" y="520">Teesta</text>
 
-            <g className={`map__rows${spot === 'garden' ? ' is-active' : ''}`} {...spotProps('garden', 'Farabari Tea™ Garden')}>
+            <g className={`map__rows${spot === 'garden' ? ' is-active' : ''}`} {...spotProps('garden', 'Farabari Tea Garden')}>
               <circle cx="300" cy="330" r="74" fill="url(#glow)" />
               <path d="M250 300 q12 -8 24 0 t24 0 t24 0" />
               <path d="M244 316 q12 -8 24 0 t24 0 t24 0 t24 0" />
@@ -98,7 +98,7 @@ export default function Origin() {
               <path d="M0 0 C -14 -18, -18 -30, -18 -38 A 18 18 0 1 1 18 -38 C 18 -30, 14 -18, 0 0 Z" />
               <circle cx="0" cy="-38" r="7" />
             </g>
-            <text className="map__label map__label--strong" x="300" y="406" textAnchor="middle">Farabari Tea™ Garden</text>
+            <text className="map__label map__label--strong" x="300" y="406" textAnchor="middle">Farabari Tea Garden</text>
 
             <g className={spot === 'siliguri' ? 'is-active' : undefined} {...spotProps('siliguri', 'Siliguri')}>
               <rect className="map__town" x="110" y="500" width="14" height="14" transform="rotate(45 117 507)" />

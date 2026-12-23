@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useState } from 'react';
 import { contact, gallery, type GalleryItem } from '@/lib/data';
 
 const POSTERS = [
@@ -20,7 +20,7 @@ function Film() {
         {playing ? (
           <iframe
             src={`https://www.youtube-nocookie.com/embed/${contact.youtubeId}?autoplay=1&rel=0&playsinline=1`}
-            title="Haathko Chai™ at Farabari Tea™ Garden"
+            title="Haathko Chai™ at Farabari Tea Garden"
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
             allowFullScreen
           />
@@ -44,18 +44,11 @@ function Film() {
   );
 }
 
-/** A photo slot: shows the real photo when it exists, box artwork until then. */
 function Photo({ item }: { item: GalleryItem }) {
-  const [failed, setFailed] = useState(false);
-  const img = useRef<HTMLImageElement>(null);
-  useEffect(() => {
-    const el = img.current;
-    if (el && el.complete && el.naturalWidth === 0) setFailed(true);
-  }, []);
   return (
-    <figure className={item.wide ? 'photo photo--wide' : 'photo'} data-placeholder={failed || undefined} data-reveal>
+    <figure className={item.wide ? 'photo photo--wide' : 'photo'} data-placeholder data-reveal>
       {/* eslint-disable-next-line @next/next/no-img-element */}
-      <img ref={img} src={failed ? item.fallback : item.src} alt={item.caption} loading="lazy" onError={() => setFailed(true)} />
+      <img src={item.src} alt={item.caption} loading="lazy" />
       {item.steam && (
         <svg className="photo__steam" viewBox="0 0 100 120" aria-hidden="true">
           <path d="M30 120 C 15 95, 45 80, 30 50 S 40 15, 30 0" />

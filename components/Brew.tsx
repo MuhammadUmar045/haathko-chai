@@ -14,7 +14,7 @@ const steps = [
   'Add one tablespoon of tea (2.50 g).',
   'Pour one cup (100 ml) of water at 90–100 °C.',
   'Steep for 5 to 7 minutes.',
-  'Add milk or sugar if you like.'
+  'Add milk or sugar.'
 ];
 
 type Phase = 'idle' | 'brewing' | 'paused' | 'done';
