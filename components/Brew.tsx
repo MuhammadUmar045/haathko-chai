@@ -12,7 +12,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).p
 const steps = [
   'Rinse the teapot with warm water.',
   'Add one tablespoon of tea (2.50 g).',
-  'Pour one cup (100 ml) of water at 90–100 °C.',
+  'Pour one cup (100 ml) of water at 90 to 100 °C.',
   'Steep for 5 to 7 minutes.',
   'Add milk or sugar.'
 ];
@@ -63,7 +63,7 @@ export default function Brew() {
 
   const status = {
     idle: 'Pick a tea and a steep time.',
-    brewing: `Steeping ${brewTea.name.toLowerCase()} at 90–100 °C.`,
+    brewing: `Steeping ${brewTea.name.toLowerCase()} at 90 to 100 °C.`,
     paused: `Paused at ${fmt(Math.ceil(left))}.`,
     done: `Your ${brewTea.name.toLowerCase()} is ready. Strain and enjoy.`
   }[phase];

@@ -33,11 +33,11 @@ const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Haathko Chai™ — Handcrafted single estate tea from Farabari, Dooars',
+  title: 'Haathko Chai™ | Handcrafted single estate tea from Farabari, Dooars',
   description:
     'Haathko Chai™ is artisanal orthodox black and green tea, hand plucked and hand processed in small batches at Farabari Tea Garden on the banks of the Teesta, Dooars.',
   openGraph: {
-    title: 'Haathko Chai™ — processed by hand',
+    title: 'Haathko Chai™ | processed by hand',
     description: 'Handcrafted premium orthodox black and green tea from Farabari Tea Garden, Dooars.',
     images: ['/images/box-black-front.jpg'],
     type: 'website'

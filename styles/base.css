@@ -28,7 +28,6 @@ p:last-child { margin-bottom: 0; }
 .section--dark h2, .section--dark h3 { color: var(--on-dark); }
 .section--dark .section-head p, .section--dark .lead { color: var(--on-dark-soft); }
 .section--dark .eyebrow, .section--dark .section-head .eyebrow { color: var(--yellow); }
-.section--dark .eyebrow::before { background: var(--yellow); }
 
 .section-head { max-width: 640px; margin-bottom: clamp(2rem, 4vw, 3rem); }
 .section-head h2 { font-size: var(--t-xl); margin-bottom: .6rem; }
@@ -40,7 +39,6 @@ p:last-child { margin-bottom: 0; }
 
 /* small label above a heading: a short rule plus sentence-case text */
 .eyebrow, .section-head .eyebrow { display: flex; align-items: center; gap: .7rem; margin: 0 0 1rem; color: var(--leaf); font-weight: 600; font-size: var(--t-sm); line-height: 1.4; }
-.eyebrow::before { content: ""; width: 28px; height: 2px; background: currentColor; }
 
 .kicker { display: inline-block; margin-bottom: .9rem; color: var(--leaf); font-weight: 600; font-size: var(--t-sm); }
 .lead { font-size: var(--t-md); line-height: 1.6; color: var(--ink-soft); max-width: 36em; }
