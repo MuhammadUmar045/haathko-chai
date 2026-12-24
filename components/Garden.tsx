@@ -6,7 +6,7 @@ import { contact, gallery, type GalleryItem } from '@/lib/data';
 const POSTERS = [
   `https://i.ytimg.com/vi/${contact.youtubeId}/oardefault.jpg`,
   `https://i.ytimg.com/vi/${contact.youtubeId}/hqdefault.jpg`,
-  '/images/sketch-green.jpg'
+  '/images/cup-green.jpg'
 ];
 
 /** YouTube Short that loads only when played (no third-party cookies before then). */

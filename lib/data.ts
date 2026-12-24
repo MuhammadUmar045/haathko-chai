@@ -42,10 +42,11 @@ export const contact = {
 };
 
 export const address = [
-  'Farabari Tea™ Co',
-  '147, Suryashikha Sarani',
-  'PO Rabindra Sarani, Siliguri 734006',
-  'Dist. Darjeeling, West Bengal'
+  'Holding No. 673/931, 147, Suryasikha Sarani',
+  'East Vivekananda Pally, Ward No. 38',
+  'P.O. Rabindra Sarani, P.S. Bhaktinagar',
+  'Siliguri, District Jalpaiguri',
+  'West Bengal 734006, India'
 ];
 
 export const certificates = [

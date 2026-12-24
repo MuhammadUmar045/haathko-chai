@@ -7,13 +7,13 @@ export default function Footer() {
     <footer className="site-footer">
       <div className="wrap site-footer__grid">
         <div className="site-footer__brand">
-          <span className="brand-seal"><Image src="/images/seal-green.png" alt="Farabari Tea™ Co. seal" width={96} height={96} /><sup aria-hidden="true">™</sup></span>
+          <span className="brand-seal"><Image src="/images/seal-green.png" alt="Farabari Tea Co.™ seal" width={96} height={96} /><sup aria-hidden="true">™</sup></span>
           <p className="site-footer__word"><Wordmark /></p>
-          <p>Handcrafted premium orthodox tea by Farabari Tea™ Co.</p>
+          <p>Handcrafted premium orthodox tea by Farabari Tea Co.™</p>
         </div>
         <div>
           <h3 className="site-footer__h">Processing unit &amp; office</h3>
-          <address>{address.map((l) => <span key={l}>{l}<br /></span>)}</address>
+          <address><strong>Farabari Tea Co.™</strong><br />{address.map((l) => <span key={l}>{l}<br /></span>)}</address>
         </div>
         <div>
           <h3 className="site-footer__h">Trade enquiries</h3>
@@ -30,7 +30,7 @@ export default function Footer() {
         </div>
       </div>
       <div className="wrap site-footer__base">
-        <p>© {new Date().getFullYear()} Farabari Tea™ Co. All rights reserved.</p>
+        <p>© {new Date().getFullYear()} Farabari Tea Co.™ All rights reserved.</p>
         <p>100% vegetarian. Best before 24 months from packaging.</p>
       </div>
     </footer>
