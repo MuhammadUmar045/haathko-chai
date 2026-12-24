@@ -11,17 +11,15 @@ export default function Certificates() {
           <p><strong>Factory address</strong><br />{address.join(', ')}</p>
         </div>
         <dl className="certificate-grid">
-          {certificates.map(({ title, number }) => (
+          {certificates.map(({ title, number, issuer }) => (
             <div key={title}>
               <dt>{title}</dt>
               <dd>
-                {number}
-                {title === 'Tea Board licence' && (
-                  <Image src="/images/tea-board.png" width={208} height={48} alt="Tea Board India" />
-                )}
                 {title === 'FSSAI licence' && (
                   <Image src="/images/fssai.jpg" width={64} height={54} alt="" />
                 )}
+                {number}
+                {issuer && <span>{issuer}</span>}
               </dd>
             </div>
           ))}

@@ -52,7 +52,7 @@ export const address = [
 export const certificates = [
   { title: 'Tea Board licence', number: 'TB|LC|C-10133' },
   { title: 'FSSAI licence', number: '12826009000015' },
-  { title: 'Trade licence', number: '0917P934525366751' },
+  { title: 'Trade licence', number: '0917P934525366751', issuer: 'Siliguri Corporation' },
   { title: 'GSTIN', number: '19AIIPS0857K1ZN' }
 ];
 

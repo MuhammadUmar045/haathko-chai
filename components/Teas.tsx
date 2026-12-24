@@ -50,7 +50,7 @@ function TeaInfo({ tea }: { tea: Tea }) {
           <p className="small">Almost zero calories when brewed without sugar or milk. Not recommended for infants below 1 year of age.</p>
         </Accordion>
         <Accordion id={`store-${tea.id}`} title="Storage and shelf life">
-          <p>Store in a cool, dry place in an airtight container. Best before 24 months from the date of packaging. Natural colour variations may occur.</p>
+          <p>Store in a cool, dry place in an airtight container. Best before 24 months from the date of manufacture. Natural colour variations may occur.</p>
         </Accordion>
       </div>
     </div>

@@ -19,19 +19,19 @@ export default function Footer() {
           <h3 className="site-footer__h">Trade enquiries</h3>
           <p>Retailers, Tea Boutiques and Hotels</p>
           <p>
-            <a href={`tel:${contact.phoneTel}`}>{contact.phoneDisplay}</a><br />
             <a href={`https://wa.me/${contact.phoneIntl}`} target="_blank" rel="noopener">WhatsApp us</a><br />
+            <a href={`tel:${contact.phoneTel}`}>{contact.phoneDisplay}</a><br />
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
         </div>
         <div>
-          <h3 className="site-footer__h"><a href="#certificates">Licence numbers</a></h3>
-          <p>Tea Board, FSSAI, trade licence and GSTIN</p>
+          <h3 className="site-footer__h"><a href="#certificates">Licence Numbers</a></h3>
+          <p>Tea Board, FSSAI, Trade Licence and GSTIN</p>
         </div>
       </div>
       <div className="wrap site-footer__base">
         <p>© {new Date().getFullYear()} Farabari Tea Co.™ All rights reserved.</p>
-        <p>100% vegetarian. Best before 24 months from packaging.</p>
+        <p>100% vegetarian.</p>
       </div>
     </footer>
   );

@@ -279,7 +279,8 @@ a[href^="mailto:"] { overflow-wrap: anywhere; }
 .certificate-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 220px), 1fr)); gap: 1rem; margin: 0; }
 .certificate-grid div { border-top: 1px solid var(--leaf); padding: 1rem 0; }
 .certificate-grid dt { font-size: .9rem; color: var(--ink-soft); }
-.certificate-grid dd { display: flex; align-items: center; flex-wrap: wrap; gap: .5rem; margin: .35rem 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.certificate-grid dd { display: flex; flex-direction: column; align-items: flex-start; gap: .5rem; margin: .35rem 0 0; font-weight: 600; font-variant-numeric: tabular-nums; }
+.certificate-grid dd span { font-size: .9rem; font-weight: 400; color: var(--ink-soft); }
 .hero__badge { width: 148px; height: 68px; border-radius: var(--r-pill); }
 .product__title { flex-wrap: wrap; gap: .25rem 1rem; }
 .product__weight { white-space: nowrap; }
