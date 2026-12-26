@@ -7,7 +7,8 @@ export default function Certificates() {
       <div className="wrap">
         <div className="section-head">
           <p className="eyebrow"><strong>Farabari Tea Co.™</strong></p>
-          <h2 id="certificates-title">Licence and registration numbers</h2>
+          <h2 id="certificates-title">Licences/Permissions</h2>
+          <p>Tea Board, FSSAI, Trade Licence and GSTIN</p>
           <p><strong>Factory address</strong><br />{address.join(', ')}</p>
         </div>
         <dl className="certificate-grid">

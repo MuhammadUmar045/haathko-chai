@@ -12,7 +12,7 @@ const fmt = (s: number) => `${Math.floor(s / 60)}:${String(Math.floor(s % 60)).p
 const steps = [
   'Rinse the teapot with warm water.',
   'Add one tablespoon of tea (2.50 g).',
-  'Pour one cup (100 ml) of water at 90 to 100 °C.',
+  'Pour one cup (100 ml) of hot water at 90 to 100 °C.',
   'Steep for 5 to 7 minutes.',
   'Add milk or sugar as per taste.'
 ];
@@ -79,7 +79,7 @@ export default function Brew() {
           <ol className="brew__steps">{steps.map((s) => <li key={s}>{s}</li>)}</ol>
         </div>
 
-        <div className="brewer" data-brewing={phase === 'brewing' || undefined} data-reveal>
+        <div className="brewer" data-reveal>
           <div className="brewer__cup">
             <svg viewBox="0 0 320 300" aria-hidden="true">
               <defs>

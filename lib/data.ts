@@ -81,6 +81,8 @@ export const craft: CraftStep[] = [
 ];
 
 // Add a new product by adding an object here.
+export const stockNotice = 'Out of stock. Expected back with the first flush in April or May 2027.';
+
 export const teas: Tea[] = [
   {
     id: 'black',

@@ -4,7 +4,7 @@ import Wordmark from './Wordmark';
 
 import Image from 'next/image';
 import { useEffect, useState } from 'react';
-import { contact, nav } from '@/lib/data';
+import { contact, nav, stockNotice } from '@/lib/data';
 
 export default function Header() {
   const [open, setOpen] = useState(false);
@@ -28,7 +28,7 @@ export default function Header() {
     <>
       <div className="announce">
         <p className="wrap">
-          <span className="announce__lead">Now taking trade orders for the new season.{' '}</span>
+          <span className="announce__lead">{stockNotice}</span>{' '}
           <a href={`tel:${contact.phoneTel}`}>Call {contact.phoneDisplay}</a>
         </p>
       </div>

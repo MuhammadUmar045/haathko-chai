@@ -24,10 +24,6 @@ export default function Footer() {
             <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
         </div>
-        <div>
-          <h3 className="site-footer__h"><a href="#certificates">Licence Numbers</a></h3>
-          <p>Tea Board, FSSAI, Trade Licence and GSTIN</p>
-        </div>
       </div>
       <div className="wrap site-footer__base">
         <p>© {new Date().getFullYear()} Farabari Tea Co.™ All rights reserved.</p>

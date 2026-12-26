@@ -1,7 +1,7 @@
 'use client';
 
 import Image from 'next/image';
-import { teas } from '@/lib/data';
+import { stockNotice, teas } from '@/lib/data';
 import { useTea } from './TeaContext';
 
 /** Product cards, the way tea shops present their range. Hover shows the cup. */
@@ -40,9 +40,10 @@ export default function Collection() {
                 <ul className="product__notes" aria-label="Tasting notes">
                   {t.notes.map((n) => <li key={n}>{n}</li>)}
                 </ul>
+                <p className="product__stock">{stockNotice}</p>
                 <div className="product__actions">
                   <button type="button" className="btn btn--green" onClick={() => open(t.id)}>View details</button>
-                  <a className="btn btn--outline" href="#trade">Order for your shop</a>
+                  <a className="btn btn--outline" href="#trade">Trade enquiries</a>
                 </div>
               </div>
             </li>
