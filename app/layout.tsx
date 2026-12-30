@@ -27,29 +27,57 @@ const sans = localFont({
   display: 'swap'
 });
 
-const siteUrl = process.env.VERCEL_PROJECT_PRODUCTION_URL
-  ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
-  : 'http://localhost:3000';
+const siteUrl = 'https://www.haathkochai.com/';
+const title = 'Haathko Chai™ | Single Estate Black & Green Tea from Dooars';
+const description =
+  'Explore hand-plucked orthodox black and green teas from Farabari Tea Garden in the Dooars, West Bengal. Find brewing tips and enquire about wholesale supply.';
 
 export const metadata: Metadata = {
   metadataBase: new URL(siteUrl),
-  title: 'Haathko Chai™ | Handcrafted single estate tea from Farabari, Dooars',
-  description:
-    'Haathko Chai™ is artisanal orthodox black and green tea, hand plucked and hand processed in small batches at Farabari Tea Garden on the banks of the Teesta, Dooars.',
+  title,
+  description,
+  alternates: { canonical: siteUrl },
+  verification: { google: 'gdyGnJcEt9prypj63lIoxz-4yZqUkA_wRpLWMHQ1Dto' },
   openGraph: {
-    title: 'Haathko Chai™ | processed by hand',
-    description: 'Handcrafted premium orthodox black and green tea from Farabari Tea Garden, Dooars.',
-    images: ['/images/box-black-front.jpg'],
+    title,
+    description,
+    url: siteUrl,
+    siteName: 'Haathko Chai',
+    images: [{ url: '/images/box-black-front.jpg', alt: 'Haathko Chai black tea box' }],
     type: 'website'
   }
 };
 
+const schema = {
+  '@context': 'https://schema.org',
+  '@graph': [
+    {
+      '@type': 'WebSite',
+      name: 'Haathko Chai',
+      url: siteUrl,
+      publisher: { '@id': siteUrl + '#organization' }
+    },
+    {
+      '@type': 'Organization',
+      '@id': siteUrl + '#organization',
+      name: 'Farabari Tea Co.',
+      url: siteUrl,
+      brand: { '@type': 'Brand', name: 'Haathko Chai' },
+      email: 'mail@farabaritea.com',
+      telephone: '+919474976987'
+    }
+  ]
+};
 export const viewport: Viewport = { themeColor: '#173A24' };
 
 export default function RootLayout({ children }: { children: React.ReactNode }) {
   return (
     <html lang="en" className={`${serif.variable} ${sans.variable}`}>
       <body>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(schema).replace(/</g, '\u003c') }}
+        />
         <a className="skip-link" href="#main">Skip to content</a>
         {children}
       </body>
